@@ -1,1 +1,1 @@
-The RightAscension data type was created to encapsulate all functionality of an objects right ascension.
+The **RightAscension** data type was created to encapsulate all functionality dealing with an object’s right ascension.  It was primarily created to handle parsing of strings when reading from files, but it also can be used to return the right ascension in different formats.
