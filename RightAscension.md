@@ -1,0 +1,1 @@
+The RightAscension data type was created to encapsulate all functionality of an objects right ascension.
