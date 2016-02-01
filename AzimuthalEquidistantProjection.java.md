@@ -1,0 +1,1 @@
+This class handles converting equatorial coordinates to cartesian coordinates for and azimuthal equidistant projection.
