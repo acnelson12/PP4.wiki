@@ -1,1 +1,0 @@
-The **ScriptPreprocessor** is designed to get initial parameters from the script before the program continues with processing other data and files.  A lot of changes will be occurring in the code of this object.
