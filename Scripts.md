@@ -1,6 +1,6 @@
 Statements of scripts are grouped into three categories: map specifications, map configurations, and map elements.  Each category is processed in its entirety before the next category is processed.  Map specifications are concerned with what is being mapped: where in the sky, how big of an area, and at what scale.  Map configurations are concerned with how the map is drawn: what colors to use, what fonts, where to write the file, etc.  Map elements are the data that actually get plotted on the map depending on the specifications and according to the configurations.  They include stars, clouds, labels, etc.
 
-Specifications express _which_ elements will be plotted; configurations express _the manner_ in which elements are to be plotted.
+Specifications express _which_ elements will be plotted; configurations express _the manner_ in which elements will be plotted.
 
 All statements are delimited by semi-colons.  Comments are created with the `#` symbol.
 # Commands
