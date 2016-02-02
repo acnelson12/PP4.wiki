@@ -1,9 +1,9 @@
-Elements of scripts are grouped into three categories: map specifications, map configurations, and map elements.  Each category is processed in its entirety before the next category is processed.  Map specifications are concerned with what is being mapped: where in the sky, how big, and at what scale.  Map configurations are concerned with how the map is drawn: what colors to use, what fonts, where to write the file, etc.  Map elements are the data that actually get plotted on the map, depending on the specifications and according to the configurations.  They include stars, clouds, labels, etc.
+Elements of scripts are grouped into three categories: map specifications, map configurations, and map elements.  Each category is processed in its entirety before the next category is processed.  Map specifications are concerned with what is being mapped: where in the sky, how big of an area, and at what scale.  Map configurations are concerned with how the map is drawn: what colors to use, what fonts, where to write the file, etc.  Map elements are the data that actually get plotted on the map depending on the specifications and according to the configurations.  They include stars, clouds, labels, etc.
 
 Specifications express _which_ elements will be plotted; configurations express _the manner_ in which the elements will be plotted.
 # Commands
 ### include
-The `include` command is simply used to specify the inclusion of other PP4 files.  Its use is encouraged for modularity.  Any included files will be read as if their contents had been copied and pasted at the location of the `include` command.
+The `include` command is simply used to specify the inclusion of other PP4 files.  Its use is encouraged for modularity.  Any included files will be read as if their contents had been copied and pasted at the location of the `include` command.  The depth of inclusion is unlimited.
 ## Map Specifications
 ### right_ascension
 The right ascension for the center of the map.
@@ -20,3 +20,5 @@ The first line of a PP4 file may contain a `@` symbol.  This allows for the file
 * `specifications`: Used for files containing map specifications.
 * `configurations`: Used for files containing map configurations.
 * `stars`
+* `h_ii`
+* `milkyway`
