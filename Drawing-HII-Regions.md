@@ -23,3 +23,7 @@ The relative colors for mixing are then:
 * 3r 3g 7b
 
 This yields 199r 45g 73b.  Maximizing the intensity gives 255r 58g 94b or FF3A5E.
+
+http://spacemandan.net/astronomy/Deep_Space/Eagle_Nebula/In_True_Color-med.jpg
+
+Comparing this color to the picture above, the color seems reasonably accurate.
