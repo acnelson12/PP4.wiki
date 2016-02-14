@@ -1,3 +1,5 @@
+PP4 currently just uses plain red for HII regions.
+# Calculating a Better HII Color
 Visible hydrogen emissions come from the first four wavelengths of the Balmer Series.
 * Hydrogen alpha: 656 nm - FF0000
 * Hydrogen beta: 486 nm - 55DDFF
